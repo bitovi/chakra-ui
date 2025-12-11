@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "codeConnect": {
+    "include": [
+      "codeConnect/Button.figma.tsx",
+      "packages/**/*.{ts,tsx}",
+      "apps/**/*.{ts,tsx}"
+    ],
+    "exclude": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/.next/**"
+    ],
+    "parser": "react",
+    "label": "react",
+    "interactiveSetupFigmaFileUrl": "https://www.figma.com/design/7jkNETbphjIb9ap1M7H1o4",
+    "documentUrlSubstitutions": {
+      "<FIGMA_ICONS_BASE>": "https://www.figma.com/design/7jkNETbphjIb9ap1M7H1o4",
+      "<FIGMA_BUTTON>": "https://www.figma.com/design/7jkNETbphjIb9ap1M7H1o4?node-id=148-1720"
+    }
+  }
+}
